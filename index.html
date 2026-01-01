@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi buen amor</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="envelope-wrapper" id="envelope">
+            <div class="envelope">
+                <div class="letter">
+                    <div class="letter-content">
+                        <div class="heart-icon">💜</div>
+                        <div class="message">
+                            <div class="page active" id="p1">
+                                <p class="to">To: Solecito</p>
+                                <p>A veces hay personas que, sin importar el tiempo o la distancia, poco a poco empiezan a tomar un significado más profundo en nuestra vida, y esa persona en mi vida fuiste tú. Más que una casualidad, fuiste el destino. Desde que nos conocimos, dejamos de hablarnos y empezamos nuestra historia en ese 2023, mi vida cambió significativamente. Desde el 28 de septiembre de ese año, incluso antes, hasta el 2025, fue lo más hermoso que yo pude vivir en esta vida: el haber estado juntos, enamorarnos, compartir nuestra vida y nuestros sueños por tanto tiempo. Créeme que significa demasiado para mí, aunque en este momento ya no sea nuestra realidad.</p>
+                                <span class="page-info">1 / 6</span>
+                            </div>
+                            <div class="page" id="p2"><p>Lo más lindo de mi 2025 fue julio, cuando viniste aquí, y el verte por primera vez en persona. Sentirte, tocarte, abrazarte, besarte, estar contigo en persona me hizo enamorar aún más de ti: aquel chico con hermosos ojos, encantadora sonrisa, cabello rizado, tremendos brazos y un cuerpo que, ufff, no te imaginas cuánto me encantaba, aunque a ti no te gustara, y una personalidad que me enamoró más de lo que ya estaba de ti...</p><span class="page-info">2 / 6</span> <img src="24.jpeg" class="foto-carta" alt="Nuestra foto"></div>
+                            <div class="page" id="p3"><p>Fue hermoso lo que tuvimos mientras duró y, no te voy a mentir, me hubiera encantado que esta historia hubiera durado para siempre... pero entiendo que quizás no era el momento, y está bien. Créeme que jamás olvidaré los nervios y la emoción cuando nos estábamos enamorando, y luego la alegría tan inmensa de haber logrado ser novios: cada mes, cada detalle, cada noche compartida, los juegos, las películas, las risas, dormir cada noche juntos, los audios, todo...</p><span class="page-info">3 / 6</span> <img src="29.jpeg" class="foto-carta" alt="Nuestra foto"></div>
+                            <div class="page" id="p4"><p>Gracias por haberme hecho tan feliz en su momento. Yo fui demasiado feliz por haberte tenido conmigo. Gracias por darme los dos años más hermosos de mi vida, gracias por amarme y haberme permitido amarte, gracias por todos los aprendizajes y enseñanzas que me diste... Gracias por haberme permitido compartir estos últimos días contigo. Fue lindo tenerte una última vez conmigo, dormir contigo, escuchar tu voz, incluso haberlo hecho una última vez con tantas ganas, por los mensajes de cariño y que me llamaras “amorcito” por última vez... Desearía que hubieran durado más, pero disfruté demasiado de estar contigo, de tu compañía, de tenerte.</p><span class="page-info">4 / 6</span></div>
+                            <div class="page" id="p5"><p>Para este año nuevo 2026 que inicia, quiero dejarte mis mejores deseos. Quiero que logres todo lo que te propongas, que sigas siendo aquel hombre espontáneo, carismático, inteligente y valiente; que logres lo que me contaste con tanta emoción del gimnasio, que no dejes de luchar por lo que quieres, que logres ser un gran nutriólogo, que te cuides mucho a ti mismo, que comas bien, tomes agüita y que duermas bien. Solo deseo que estés bien, mi buen amor, y que encuentres la felicidad en todo lo que hagas, desde el amor propio, desde la alegría de vivir, no desde la carencia, sino en la plenitud.</p><span class="page-info">5 / 6</span> <img src="10.jpeg" class="foto-carta" alt="Nuestra foto"></div>
+                            <div class="page" id="p6">
+                                <p>Siempre tendrás un lugar en mi corazón, donde con tanto aprecio guardare esos sueños que tuvimos de algún día… Casarnos, ser esposo, tener una casa, formar una familia, ser padres de tres preciosos hijos, viajar por el mundo, montar un negocio y sobre todo esas mañanas de despertar juntos y hacer hotcakes… Quizás y en otra vida lo hubiéramos logrado y está bien. Yo me llevo conmigo la tranquilidad y la satisfacción de haber sido la mujer que vio en ti todo aquello que ni tú mismo alcanzabas a ver.</p> <span class="firma">~ 𝐂𝐨𝐧 𝐚𝐦𝐨𝐫, 𝐋𝐚𝐮</span>
+                                <button class="close-btn" onclick="closeCycle(event)">𝖮𝗉𝗋𝗂𝗆𝖾 𝖺𝗊𝗎𝗂 𝗉𝖺𝗋𝖺 𝗅𝖾𝖾𝗋 𝖽𝖾𝗌𝖽𝖾 𝗆𝗂 𝖼𝗈𝗋𝖺𝗓ó𝗇</button>
+                                <span class="page-info">6 / 6</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="heart"></div>
+        </div>
+
+        <div class="controls" id="controls">
+            <button id="prevBtn" onclick="changePage(-1, event)" disabled>Anterior</button>
+            <button id="nextBtn" onclick="changePage(1, event)">Siguiente</button>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
